@@ -29,3 +29,5 @@ Bambu Lab P3C 的開箱、首印與日常操作精靈。Python 本機伺服器 +
 | `requirements.txt` | 鎖定版本的套件 |
 | `tools/check_content.py` | 內容檢查，加 `--online` 會測試圖片與連結 |
 | `tests/` | `.venv\Scripts\python -m unittest discover tests` |
+| `tools/md_source.py` | 把原始碼收進 `md/source/`，或從 md 還原專案 |
+| `md/` | 專案紀錄與完整原始碼。還原方法見 [md/README.md](md/README.md) |
