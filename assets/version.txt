@@ -1,0 +1,12 @@
+VSVersionInfo(
+  ffi=FixedFileInfo(filevers=(1,0,0,0), prodvers=(1,0,0,0), mask=0x3f, flags=0x0, OS=0x40004, fileType=0x1, subtype=0x0, date=(0,0)),
+  kids=[
+    StringFileInfo([StringTable('040404B0', [
+      StringStruct('FileDescription', 'P3C 上機嚮導'),
+      StringStruct('FileVersion', '1.0.0'),
+      StringStruct('ProductName', 'P3C 上機嚮導'),
+      StringStruct('ProductVersion', '1.0.0'),
+      StringStruct('OriginalFilename', 'P3CGuide.exe')])]),
+    VarFileInfo([VarStruct('Translation', [1028, 1200])])
+  ]
+)

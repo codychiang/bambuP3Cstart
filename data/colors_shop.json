@@ -1,0 +1,11 @@
+[
+{"id": "17102", "type": "PLA Pure", "zh": "冷調灰", "en": "", "code": "", "kind": "solid", "hex": ["#A7A8AAFF"], "shop": true},
+{"id": "17201", "type": "PLA Pure", "zh": "番茄紅", "en": "", "code": "", "kind": "solid", "hex": ["#E10600FF"], "shop": true},
+{"id": "17401", "type": "PLA Pure", "zh": "芒果黃", "en": "", "code": "", "kind": "solid", "hex": ["#FFC72CFF"], "shop": true},
+{"id": "17500", "type": "PLA Pure", "zh": "蘋果綠", "en": "", "code": "", "kind": "solid", "hex": ["#DBE442FF"], "shop": true},
+{"id": "17501", "type": "PLA Pure", "zh": "深棕色", "en": "", "code": "", "kind": "solid", "hex": ["#5B3427FF"], "shop": true},
+{"id": "17502", "type": "PLA Pure", "zh": "青松綠", "en": "", "code": "", "kind": "solid", "hex": ["#006341FF"], "shop": true},
+{"id": "17601", "type": "PLA Pure", "zh": "晴空藍", "en": "", "code": "", "kind": "solid", "hex": ["#0090DAFF"], "shop": true},
+{"id": "17602", "type": "PLA Pure", "zh": "松石綠", "en": "", "code": "", "kind": "solid", "hex": ["#88DBDFFF"], "shop": true},
+{"id": "17800", "type": "PLA Pure", "zh": "深米色", "en": "", "code": "", "kind": "solid", "hex": ["#F3CFB3FF"], "shop": true}
+]
